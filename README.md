@@ -1,6 +1,6 @@
-# Dental aging offers new insights to the first epigenetic clock for common dolphins (*Delphinus delphis*)
+Data and code accompanying the paper 'Dental aging offers new insights to the first epigenetic clock for common dolphins (*Delphinus delphis*)'
 
-**Eva-Maria F. Hanninger¹**, Katharina J. Peters²˒³, Livia Gerber⁴, Ashley Barratclough⁵, Emma L. Betty¹,  
+Eva-Maria F. Hanninger¹, Katharina J. Peters²˒³, Livia Gerber⁴, Ashley Barratclough⁵, Emma L. Betty¹,  
 Emily I. Palmer¹, Steve Horvath⁶˒⁷, Karen A. Stockin¹  
 
 ¹ Cetacean Ecology Research Group, School of Natural Sciences, Massey University, Auckland, New Zealand  
