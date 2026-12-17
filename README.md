@@ -4,9 +4,9 @@ This repository contains data and R scripts associated with the development and 
 
 ## Associated publication
 
-Hanninger, E.M.F., Peters, K.J., Gerber, L., Barratclough, A., Betty, E.L., Palmer, E.I., Horvath, S. & Stockin, K.A.
+Hanninger, E.M.F., Peters, K.J., Gerber, L., Barratclough, A., Betty, E.L., Palmer, E.I., Horvath, S. & Stockin, K.A. (2025). Dental ageing offers new insights into the first epigenetic clock for common dolphins (Delphinus delphis). Ecology and Evolution, 15(11), e72424.
 
-**Dental aging offers new insights to the first epigenetic clock for common dolphins (*Delphinus delphis*)**
+https://doi.org/10.1002/ece3.72424
 
 ## Scope of analyses
 
