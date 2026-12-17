@@ -23,19 +23,12 @@ https://doi.org/10.1002/ece3.72424
 
 ## Licence and data reuse
 
-Copyright (c) 2026 The authors and co-authors of this repository.
+**Data:** All rights reserved. The datasets are publicly available for scientific transparency, verification of the associated publication and citation. Reuse for new research, secondary analyses, redistribution or derivative works requires prior consultation and written permission from either Karen A. Stockin or Eva-Maria F. Hanninger.
 
-Data
+**R scripts:** The scripts may be used, adapted and shared, provided that appropriate acknowledgement is given and the associated publication is cited.
 
-All rights reserved.
+Please refer to the LICENSE file for the full terms of use.
 
-The datasets are made publicly available for scientific transparency, verification of the associated publications and citation.
-
-Reuse of the data for new research, secondary analyses, redistribution or derivative works requires prior consultation and written permission from either Karen A. Stockin or Eva-Maria F. Hanninger.
-
-R scripts
-
-The R scripts may be used, adapted and shared, provided that appropriate acknowledgement is given and the associated publications are cited.
 
 ## Contact
 
