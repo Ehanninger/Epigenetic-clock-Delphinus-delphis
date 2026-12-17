@@ -23,11 +23,19 @@ https://doi.org/10.1002/ece3.72424
 
 ## Licence and data reuse
 
-The data are licensed under the Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).
+Copyright (c) 2026 The authors and co-authors of this repository.
 
-Reuse, redistribution or derivative works beyond the permissions granted under this licence require prior consultation and written permission from either Karen A. Stockin or Eva-Maria F. Hanninger.
+Data
 
-Full licence text: https://creativecommons.org/licenses/by-nc-nd/4.0/
+All rights reserved.
+
+The datasets are made publicly available for scientific transparency, verification of the associated publications and citation.
+
+Reuse of the data for new research, secondary analyses, redistribution or derivative works requires prior consultation and written permission from either Karen A. Stockin or Eva-Maria F. Hanninger.
+
+R scripts
+
+The R scripts may be used, adapted and shared, provided that appropriate acknowledgement is given and the associated publications are cited.
 
 ## Contact
 
